@@ -1,0 +1,11 @@
+## Interface: 30300
+## Title: SoloRaidFrame
+## Notes: Show Player Raid Frame
+## Author: You
+## Version: 1.0
+## SavedVariables: SoloRaidFrameDB
+## Dependencies: Ascension_CompactRaidFrames
+## OptionalDeps: BigDebuffs
+
+SoloRaidFrame.lua
+SoloRaidFrameConfig.lua
